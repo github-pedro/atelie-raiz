@@ -67,8 +67,8 @@ Para comparação, as cores originais do briefing reprovavam: branco sobre `#C06
 | Texto real do "Sobre" | função `Sobre` em `src/App.tsx` |
 | Respostas reais das perguntas frequentes | `PERGUNTAS` em `src/App.tsx` |
 | Fotos reais dos produtos | `public/img/` (nomes `<produto>-400.webp` e `-800.webp`) e `src/data/produtos.ts` |
-| Domínio definitivo (hoje provisório: `atelie-raiz.vercel.app`) | `SITE_URL` em `src/config.ts`; `canonical`, `og:url` e `og:image` em `index.html` |
-| Hospedagem (Vercel) | Projeto pronto: build `npm run build`, pasta de saída `dist` |
+| ~~Domínio~~ Resolvido em 28/11/2026: `https://atelie.dev-pedro.com` | `VITE_SITE_URL` em `.env` (alimenta `src/config.ts`, canonical, og, robots.txt e sitemap.xml) |
+| ~~Hospedagem~~ Resolvida: Hostinger, publicada pelo GitHub Actions no branch `deploy` | ver README.md, seção Publicação |
 
 ## 6. Capturas
 
