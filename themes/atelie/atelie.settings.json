@@ -1,0 +1,102 @@
+{
+  "name": "atelie",
+  "like": "neutral",
+  "mode": "light-only",
+  "settings": [
+    {
+      "thing": "--color-background-body",
+      "value": "#F7F1E8",
+      "source": "token",
+      "mode": "light"
+    },
+    {
+      "thing": "background-color",
+      "value": "#F7F1E8",
+      "source": "property",
+      "on": "app-shell",
+      "mode": "light"
+    },
+    {
+      "thing": "background-color",
+      "value": "#F7F1E8",
+      "source": "property",
+      "on": "layout-content",
+      "mode": "light"
+    },
+    {
+      "thing": "--color-text-primary",
+      "value": "#3B2A20",
+      "source": "token",
+      "mode": "light"
+    },
+    {
+      "thing": "accent",
+      "value": "#A8522F",
+      "source": "dial"
+    },
+    {
+      "thing": "--color-accent",
+      "value": "#A8522F",
+      "source": "token"
+    },
+    {
+      "thing": "font",
+      "value": "Fraunces",
+      "source": "dial",
+      "on": "heading"
+    },
+    {
+      "thing": "font",
+      "value": "inter",
+      "source": "dial",
+      "on": "body"
+    },
+    {
+      "thing": "corners",
+      "value": "medium",
+      "source": "dial"
+    },
+    {
+      "thing": "--color-text-secondary",
+      "value": "#6B5141",
+      "source": "token",
+      "mode": "light"
+    },
+    {
+      "thing": "--color-background-surface",
+      "value": "#FFFBF5",
+      "source": "token",
+      "mode": "light"
+    },
+    {
+      "thing": "--shadow-low",
+      "value": "0 2px 4px light-dark(oklch(0 0 0 / 3%), oklch(0 0 0 / 15%)), 0 4px 8px light-dark(oklch(0 0 0 / 6%), oklch(0 0 0 / 24%)), inset 0 0 0 1px light-dark(transparent, oklch(1 0 0 / 4.8%))",
+      "source": "token"
+    },
+    {
+      "thing": "--shadow-med",
+      "value": "0 2px 4px light-dark(oklch(0 0 0 / 3%), oklch(0 0 0 / 21%)), 0 4px 12px light-dark(oklch(0 0 0 / 6%), oklch(0 0 0 / 30%)), inset 0 0 0 1px light-dark(transparent, oklch(1 0 0 / 7.2%))",
+      "source": "token"
+    },
+    {
+      "thing": "--color-text-green",
+      "value": "#5A6840",
+      "source": "token",
+      "mode": "light"
+    },
+    {
+      "thing": "--color-icon-green",
+      "value": "#5A6840",
+      "source": "token",
+      "mode": "light"
+    },
+    {
+      "thing": "--color-background-green",
+      "value": "#F0F2E8",
+      "source": "token",
+      "mode": "light"
+    }
+  ],
+  "lifted": [],
+  "palette": "043e02c732d859bd2cdd75fc056f82cde72a010dcbe3159a829d2918caecd5d2"
+}

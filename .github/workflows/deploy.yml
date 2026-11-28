@@ -1,0 +1,53 @@
+# Gera o site e publica o resultado (dist/) no branch `deploy`.
+# A Hostinger (hPanel > Avançado > Git) puxa o branch `deploy` para a pasta do
+# subdomínio atelie.dev-pedro.com, disparada pelo webhook de implantação automática.
+name: Build e publicação
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Instalar o Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Build (TypeScript, Vite e pré-renderização)
+        run: npm run build
+
+      - name: Verificar com o Astryx doctor
+        run: npx astryx doctor --built dist
+
+      - name: Conferir a pré-renderização
+        run: grep -q "Peças feitas à mão, com carinho e história" dist/index.html
+
+      - name: Publicar no branch deploy
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: deploy
+          publish_dir: ./dist
+          # Mantém o histórico: a Hostinger atualiza com `git pull`.
+          force_orphan: false
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
+          commit_message: "Publicação de ${{ github.sha }}"

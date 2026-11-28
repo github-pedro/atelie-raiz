@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Prévias geradas pelo editor de temas do Astryx (refeitas com `theme editor show atelie --png`)
+themes/atelie/*.png
+themes/atelie/*.html
+node_modules/.cache
+
+# Variáveis locais (o .env versionado só tem o endereço público do site)
+.env.local
+.env.*.local
+
+# Configurações locais do Claude Code
+.claude/settings.local.json
